@@ -1,16 +1,15 @@
-- name: even or odd 
+- name: even or odd
   hosts: local
   connection: local
-  vars: 
+  vars:
     given_number: 7
   tasks:
-    when: given_number % 2 == 0
-    name: is even
-    debug:
-      msg: "given number:{{given_number}} is even"
+    - name: is even
+      debug:
+        msg: "given number: {{ given_number }} is even"
+      when: given_number % 2 == 0
 
-    name: is odd
-    debug:
-      msg: "given_number:{{given_number}}is odd"
-    when: given_number % 2 != 0
-    
+    - name: is odd
+      debug:
+        msg: "given number: {{ given_number }} is odd"
+      when: given_number % 2 != 0
