@@ -1,9 +1,9 @@
 - name: demo on vatrs-file
   hosts: local
   connection: local
-  vars_file:
-    -course.yaml.
+  vars_files:
+    - course.yaml.
   tasks:
-   - name:print variable information
+   - name: print variable information
      debug:
      msg: "HI, Iam learning {{COURSE}}, Trainer is {{TRAINER}},DURATION is {{DURATION}}"
