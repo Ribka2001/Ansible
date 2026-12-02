@@ -10,6 +10,6 @@
       prompt: "Please neter the Password"
       private: true
   tasks:
-    -name: Print username and information
-    debug:
+    - name: Print username and information
+      debug:
         msg:"Username is{{username}},password is {{Password}}" 
