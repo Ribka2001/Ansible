@@ -9,7 +9,8 @@
     - name: password
       prompt: "Please neter the Password"
       private: true
+ 
   tasks:
-    - name: Print username and information
-      debug:
-        msg:"username is{{username}}, password is {{password}}" 
+  - name: Print username and information
+    debug:
+      msg: "Username is {{ username }}, password is {{ password }}"
