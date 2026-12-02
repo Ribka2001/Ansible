@@ -2,8 +2,8 @@
   hosts: local
   connection: local
   vars_files:
-    - course.yaml.
+    - course.yaml
   tasks:
-   - name: print variable information
-     debug:
-     msg: "HI, Iam learning {{COURSE}}, Trainer is {{TRAINER}},DURATION is {{DURATION}}"
+    - name: print variable information
+      debug:
+        msg: "HI, Iam learning {{COURSE}}, Trainer is {{TRAINER}},DURATION is {{DURATION}}"
