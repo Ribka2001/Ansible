@@ -4,8 +4,9 @@
   tasks:
     - name: print nameservers
       debug:
-        msg: "Hi {{ items }}"
+        msg: "Hi {{item}}"
       loop:
        - Ramesh
        - Raheem
        - John
+
