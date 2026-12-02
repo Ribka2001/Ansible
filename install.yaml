@@ -1,0 +1,12 @@
+- name : Install pacakages
+  hosts: frontend
+  become: yes
+  tasks: 
+    -name: install pacakages
+    package: 
+      name:"{{item}}"
+    state: present
+    loop:
+      - nginx
+      - mysql 
+      - git
