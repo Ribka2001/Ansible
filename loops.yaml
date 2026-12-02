@@ -6,6 +6,6 @@
       debug:
         msg: "Hi {{items}}"
       loop:
-       -Ramesh
-       -Raheem
-       -John
+       - Ramesh
+       - Raheem
+       - John
