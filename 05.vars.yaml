@@ -1,0 +1,23 @@
+- name: course information
+  hosts: local
+  connection: local
+  vars:
+    course: "DevSecops with AIPOs"
+    duration_in_hrs: 150
+    is_live_session: true
+    topics: 
+      -Linux
+      -SHELL
+      -Ansible
+    more_details:
+      months: "5"
+      trainer: "Ribka"
+  tasks:
+    -name: print information
+    debug:
+      msg:
+        name:{{course}}
+        duration:{{duration_in_hrs}}
+        is_it_live:{{is_live_sessions}}
+        topics:{{topics}}
+        more-details:{{more_details}}
