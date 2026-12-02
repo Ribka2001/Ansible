@@ -3,3 +3,8 @@
 
 [local]
 local
+
+[frontend:vars]
+COURSE=Ansible
+TRAINER=Rahul
+DURATION=30days
