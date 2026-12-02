@@ -3,10 +3,13 @@
   become: yes
   tasks: 
     - name: install pacakages
-      package: 
-        name:"{{item}}"
-      state: present
+      package:
+        name: "{{item}}"
+        state: present
       loop:
         - nginx
         - mysql 
         - git
+
+
+
