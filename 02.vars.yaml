@@ -12,4 +12,4 @@
   tasks:
     - name: Print username and information
       debug:
-        msg:"Username is{{username}},Password is {{Password}}" 
+        msg:"Username is{{username}}, password is {{Password}}" 
