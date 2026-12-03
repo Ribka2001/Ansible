@@ -1,0 +1,9 @@
+- name: check the Ip address is valid
+  hosts: local
+  connection: local
+  vars:
+    value: 88978.343.223.22
+  tasks:
+    - name: check ip
+      debug:
+       msg: "{{ value|ansible.utils.ipaddr }}"
