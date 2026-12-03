@@ -3,5 +3,5 @@
   connection: local
   tasks:
     -name: command test
-      command: cat /etc/passwd | grep root
-      register: users_output
+    shell: cat /etc/passwd | grep root
+    register: users_output
