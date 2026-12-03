@@ -8,7 +8,7 @@
     action: true
   tasks:
     - name: create ec2-instance
-      amazon.aws.ec2-instance:
+      amazon.aws.ec2_instance:
         instance_type: t3.micro
         name: "roboshop-{{item}}"
         image-id: "{{image-id}}"
