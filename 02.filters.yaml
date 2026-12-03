@@ -6,4 +6,4 @@
   tasks:
     - name: conevrt to upper case
       debug:
-        msg: " the name is:{{ name | upper}}"
+        msg: " the name is:{{ name | lower}}"
