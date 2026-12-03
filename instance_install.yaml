@@ -3,8 +3,8 @@
   connection: local
   vars:
     instances: ["mongodb","redis","mysql","rabbitmq"]
-    image-id: ami-0055977a6e828a4f4
-    domain-name: ribkateja.onine
+    image_id: ami-0055977a6e828a4f4
+    domain_name: ribkateja.onine
     action: true
   tasks:
     - name: create ec2-instance
