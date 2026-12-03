@@ -5,7 +5,7 @@
     instances: ["mongodb", "redis", "mysql", "rabbitmq"]
     image_id: ami-0055977a6e828a4f4
     domain_name: ribkateja.onine
-    instance_action: true
+    instance_action: create
   tasks:
     - name: create ec2-instance
       amazon.aws.ec2_instance:
