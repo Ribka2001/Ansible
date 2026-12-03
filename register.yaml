@@ -5,3 +5,4 @@
     - name: command test
       shell: cat /etc/passwd | grep root
       register: users_output
+        msg: "{{users_output}}""
