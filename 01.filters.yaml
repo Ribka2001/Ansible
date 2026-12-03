@@ -8,6 +8,6 @@
       project: roboshop
       environment: dev
   task:
-    -name: convert string to list
-    debug:
+    - name: convert string to list
+      debug:
         msg: " Topics are :{{topics | split(,)}}"
