@@ -2,6 +2,6 @@
   hosts: local
   connection: local
   tasks:
-    -name: command test
-    shell: cat /etc/passwd | grep root
-    register: users_output
+    - name: command test
+      shell: cat /etc/passwd | grep root
+      register: users_output
