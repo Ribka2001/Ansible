@@ -19,6 +19,7 @@
         - roboshop-redis
         - roboshop-mysql
         - roboshop-rabbitmq
+        - roboshop-frontend
 
 
     - name: create ec2-instance
