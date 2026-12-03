@@ -66,3 +66,15 @@
         overwrite: true
       loop: "{{ ec2_output.results }}"
       when: instance_action == "create"
+
+    - name: delete r53 records
+      amazon.aws.route53:
+        state: absent
+        zone: "{{ domain_name }}"
+        record: "{{ item }}.{{ domain_name }}" # mongodb.daws90s.shop
+        ttl: 1
+        type: A
+      loop: "{{ instances  }}"  
+      when: instance_action == "delete"
+
+  
