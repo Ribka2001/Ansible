@@ -15,9 +15,9 @@
         secruity groups:
           - "roboshop-{{item}}"
           - roboshop-common
-        loop: "{{instances}}"
-        register: ec2-output
-        when: action == "create"
+      loop: "{{instances}}"
+      register: ec2-output
+      when: action == "create"
     - name: print output
       debug:
         msg: "{{ec2-output}}"
