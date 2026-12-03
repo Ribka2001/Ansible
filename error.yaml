@@ -6,7 +6,7 @@
     - name: check roboshop user exist or not
       command: id roboshop
       register: users_output
-      ignore_error: true
+      ignore_errors: true
 
     - name : print users_output
       debug:
