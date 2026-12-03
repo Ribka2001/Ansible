@@ -21,3 +21,15 @@
     - name: print output
       debug:
         msg: "{{ec2_output}}"
+    - name: create security groups
+      amazon.aws.ec2_security_group:
+        name: "{{ item }}"
+        description: "Roboshop security group"
+        vpc_id: vpc-030374f6672417c07
+        state: present
+      loop:
+        - roboshop-common
+        - roboshop-mongodb
+        - roboshop-redis
+        - roboshop-mysql
+        - roboshop-rabbitmq
