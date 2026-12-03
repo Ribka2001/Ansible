@@ -7,7 +7,7 @@
       name: Ansible
       project: roboshop
       environment: dev
-    taglist: {
+    taglist: [
       {
         "key": "name",
         "value": "Ansible"
@@ -16,7 +16,7 @@
         "key": "environment",
         "value": "dev"
       }
-    }
+    ]
   tasks:
     - name: convert string to list
       debug:
@@ -28,5 +28,5 @@
     
     - name: convert string to map
       debug:
-        msg: " To :{{taglist | dict2items}}"
+        msg: " To :{{taglist | items2dict}}"
 
