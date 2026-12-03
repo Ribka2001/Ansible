@@ -10,7 +10,7 @@
 
     - name : print users_output
       debug:
-        msg: "{{user_output}}"
+        msg: "{{users_output}}"
 
     - name : create user
       command: useradd roboshop
