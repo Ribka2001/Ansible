@@ -17,7 +17,7 @@
           - roboshop-common
       loop: "{{instances}}"
       register: ec2_output
-      when: action == "create"
+      when: instance_action == "create"
     - name: print output
       debug:
         msg: "{{ec2_output}}"
