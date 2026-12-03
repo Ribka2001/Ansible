@@ -2,7 +2,7 @@
   hosts: local
   connection: local
   vars:
-    value: 88978.343.223.22
+    value: 8.8.8.8
   tasks:
     - name: check ip
       debug:
