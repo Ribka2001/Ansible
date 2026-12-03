@@ -6,7 +6,12 @@
     - name: check roboshop user exist or not
       command: id roboshop
       register: users_output
+      ignore_error: true
 
     - name : print users_output
       debug:
         msg: "{{user_output}}"
+
+    - name : create user
+      command: useradd roboshop
+      when: user_output, rc != 0
