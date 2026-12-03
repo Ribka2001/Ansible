@@ -1,0 +1,23 @@
+- name: roboshop instance management
+  hosts: local
+  connection: local
+  vars:
+    instances: ["mongodb","redis","mysql","rabbitmq"]
+    image-id: ami-0055977a6e828a4f4
+    domain-name: ribkateja.onine
+    action: true
+  tasks:
+    - name: create ec2-instance
+      amazon.aws.ec2-instance:
+        instance_type: t3.micro
+        name: "roboshop-{{item}}"
+        image-id: "{{image-id}}"
+        secruity groups:
+          - "roboshop-{{item}}"
+          - roboshop-common
+        loop: "{{instances}}"
+        register: ec2-output
+        when: action == "create"
+    - name: print output
+      debug:
+        msg: "{{ec2-output}}"
