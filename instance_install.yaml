@@ -86,7 +86,7 @@
         type: A
       loop: "{{ instances  }}"  
       when: 
-      - action == "delete"
+      - instance_action == "delete"
       - item == "frontend"
   
     - name: delete ec2 instances
@@ -95,4 +95,4 @@
         name: "roboshop-{{ item }}"
         wait: false
       loop: "{{ instances  }}"  
-      when: action == "delete"
+      when: instance_action == "delete"
