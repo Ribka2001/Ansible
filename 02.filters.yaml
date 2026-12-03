@@ -1,0 +1,9 @@
+- name: convert to uppercase
+  hosts: local
+  connection: local
+  vars:
+    name: Ribka
+  tasks:
+    - name: conevrt to upper case
+      debug:
+        msg: " the name is:{{'upper'}}"
