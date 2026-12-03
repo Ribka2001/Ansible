@@ -9,11 +9,11 @@
       environment: dev
     taglist: [
       {
-        "key": "name"
+        "key": "name",
         "value": "Ansible"
       },
       {
-        "key": "environment"
+        "key": "environment",
         "value": "dev"
       }
     ]
