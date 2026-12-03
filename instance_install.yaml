@@ -20,4 +20,4 @@
       when: action == "create"
     - name: print output
       debug:
-        msg: "{{ec2-output}}"
+        msg: "{{ec2_output}}"
