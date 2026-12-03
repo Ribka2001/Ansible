@@ -1,15 +1,15 @@
-- name: Install and start nginx
-  hosts: frontend
-  become: yes
+- name: isntall and start nginx
+  hostt: local
+  connection : local
   tasks:
-    - name: Install nginx
-      ansible.builtin.package:
-       name: nginx
-       state: present
+  - name: Install nginx
+  ansible.builtin.package:
+    name: nginx
+    state: present
 
-    - name: start nginx
-      service:
-        name: nginx
-        state: started
-        enabled: yes
-    
+
+- name: start nginx
+  service:
+    - name: nginx
+      state: started
+      enabled: yes
