@@ -3,7 +3,7 @@
   became: yes
   tasks:
     - name: enable nodejs
-      command: dnf enable nodejs:20 -y
+      command: dnf module enable nodejs:20 -y
     - name: Install nodejs
       package:
         name: nodejs
