@@ -9,3 +9,6 @@ redis.ribkateja.online
 
 [mysql]
 mysql.ribkateja.online
+
+[rabbitmq]
+rabbitmq.ribkateja.online
