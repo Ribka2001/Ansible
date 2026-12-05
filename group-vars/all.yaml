@@ -1,5 +1,5 @@
-ansible-user: ec2-user
-ansible-password: DevOps321
+ansible_user: ec2-user
+ansible_password: DevOps321
 MONGODB_HOST: mongodb.ribkateja.online
 REDIS_HOST: redis.mongodb.ribkateja.online
 MYSQL_HOST: mysql.ribkateja.online
