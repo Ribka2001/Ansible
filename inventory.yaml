@@ -12,3 +12,12 @@ mysql.ribkateja.online
 
 [rabbitmq]
 rabbitmq.ribkateja.online
+
+[catalogue]
+catalogue.ribkateja.online
+
+[user]
+user.ribkateja.online
+
+[cart]
+cart.ribkateja.online

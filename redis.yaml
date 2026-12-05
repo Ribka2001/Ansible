@@ -1,4 +1,4 @@
-- name: configuring mongodb server
+- name: configuring redis server
   hosts: redis
   become: yes
   tasks: 
@@ -23,3 +23,4 @@
         name: redis
         state: started
         enabled: yes
+    
