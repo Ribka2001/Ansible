@@ -4,7 +4,7 @@
   tasks: 
     - name: install mysql
       package:
-        name: mysql
+        name: mysql-server
         state: present
 
 
@@ -13,6 +13,9 @@
         name: mysqld
         state: started
         enabled: yes
+
+  
+    
 
     - name: set Root password
       command: mysql_secure_installation --set-root-pass RoboShop@1
