@@ -22,7 +22,7 @@
       user:
         name: RoboShop
         password: roboshop123
-        permissions:
+      permissions:
         - vhost: /
           configure_priv: .*
           read_priv: .*
