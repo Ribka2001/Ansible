@@ -13,7 +13,7 @@
       user:
         name: roboshop
         system: true
-        path: /home/app
+        home: /home/roboshop
         shell: /sbin/nologin
         comment: "roboshop system user"
         
