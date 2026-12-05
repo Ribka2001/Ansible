@@ -35,7 +35,7 @@
     - name: download Url
       get_url:
         url: https://roboshop-artifacts.s3.amazonaws.com/user-v3.zip 
-        dest: /tmp/catalogue.zip
+        dest: /tmp/user.zip
 
     - name: unzip user
       unarchive:
