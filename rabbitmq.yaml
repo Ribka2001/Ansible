@@ -1,4 +1,4 @@
-- name: configuring mysql server
+- name: configuring rabbitmq server
   hosts: rabbitmq
   become: yes
   tasks: 
@@ -30,5 +30,4 @@
       state: present
 
 
-      rabbitmqctl add_user roboshop roboshop123
-rabbitmqctl set_permissions -p / roboshop ".*" ".*" ".*"
+      
