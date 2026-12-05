@@ -2,7 +2,7 @@
   hosts: local
   connection: local
   vars:
-    instances: ["mongodb", "redis", "mysql", "rabbitmq", "frontend", "catalogue", "user"]
+    instances: ["mongodb", "redis", "mysql", "rabbitmq", "frontend", "catalogue", "user", "cart"]
     image_id: ami-0055977a6e828a4f4
     domain_name: ribkateja.online
     instance_action: create
@@ -23,6 +23,7 @@
         - roboshop-frontend
         - roboshop-catalogue
         - roboshop-user
+        - roboshop-cart
 
 
     - name: create ec2-instance
