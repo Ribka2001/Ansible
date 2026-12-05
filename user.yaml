@@ -1,6 +1,6 @@
 - name: install node.js
   hosts: user
-  became: yes
+  become: yes
   tasks:
     - name: enable nodejs
       command: dnf module enable nodejs:20 -y
