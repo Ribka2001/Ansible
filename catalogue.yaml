@@ -75,6 +75,6 @@
         daemon_reload: true
     - name: enable and start catalogue
       service:
-      name: catalogue
-      state: restarted
-      enabled: yes
+        name: catalogue
+        state: restarted
+        enabled: yes
