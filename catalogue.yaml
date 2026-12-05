@@ -1,6 +1,8 @@
 - name: configuring catalogue server
   hosts: catalogue
   become: yes
+  vars:
+    MONGODB_HOST: mongodb.ribkateja.online
   tasks: 
     - name: Enable nodejs
       command: dnf module enable nodejs:20 -y
