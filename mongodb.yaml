@@ -1,7 +1,7 @@
 - name: configuring mongodb server
   hosts: local
   become: yes
-  taks: 
+  tasks: 
     - name: copy mongodb repo
       copy:
         src: mongo.repo
