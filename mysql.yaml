@@ -11,7 +11,7 @@
     - name: start and enable service
       service:
         name: mysqld
-        status: started
+        state: started
         enabled: yes
 
     - name: set Root password
