@@ -8,12 +8,12 @@
         dest: /etc/yum.repos.d/rabbitmq.repo
     - name: install rabbitmq
       package:
-        name: rabbitmq
+        name: rabbitmq-server
         state: present
 
     - name: start and enable service
       service:
-        name: rabbitmq
+        name: rabbitmq-server
         state: started
         enabled: yes
 

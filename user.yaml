@@ -1,0 +1,12 @@
+- name: install node.js
+  hosts: user
+  became: yes
+  tasks:
+    -name: enable nodejs
+     command: dnf enable nodejs:20 -y
+     
+    - name: Install nodejs
+      package:
+        name: nodejs
+        state: present
+    - name:
