@@ -6,7 +6,7 @@
      command: dnf module enable redis:7 -y
    - name: install mongodb
      package:
-        name: mongodb-org
+        name: redis
         state: present
    - name: allow remote connections
      replace:
