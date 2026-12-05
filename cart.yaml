@@ -56,6 +56,6 @@
           daemon_reload: true
     - name: enable and restart cart
       service:
-          name: user
+          name: cart
           state: restarted
           enabled: yes
