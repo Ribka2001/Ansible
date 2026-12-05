@@ -19,9 +19,8 @@
 
     - name: create user
       community.rabbitmq.rabbitmq_user:
-      user:
-        name: RoboShop
-        password: roboshop123
+      user: RoboShop
+      password: roboshop123
       permissions:
         - vhost: /
           configure_priv: .*
