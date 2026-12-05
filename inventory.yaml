@@ -3,3 +3,6 @@ localhost ansible_connection=local
 
 [mongodb]
 mongodb.ribkateja.online
+
+[redis]
+redis.ribkateja.online
